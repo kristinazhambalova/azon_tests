@@ -20,3 +20,22 @@ class DataGenerator:
     def generate_full_name():
         return fake.name()
 
+    @staticmethod
+    def generate_phrase():
+        return fake.catch_phrase()
+
+    @staticmethod
+    def generate_sku() -> str:
+        return fake.uuid4()
+
+    @staticmethod
+    def generate_price() -> float:
+        return fake.random_int(min=1, max=100000000) / 100
+
+    @staticmethod
+    def generate_stock() -> int:
+        return fake.random_int(min=1, max=1000000)
+
+    @staticmethod
+    def generate_word():
+        return f'{fake.word()}-{fake.uuid4()}'
